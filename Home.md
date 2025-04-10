@@ -34,8 +34,8 @@ Both developers collaborated closely throughout the entire process, ensuring a h
 
 The backend services are hosted on a cloud virtual machine (VM) configured with:
 
-- **4 vCPU**
-- **4 GB RAM**
+- **2 vCPU**
+- **8 GB RAM**
 - **FastAPI server running with Uvicorn**
 - **Firestore** used for cloud-based data storage
 
