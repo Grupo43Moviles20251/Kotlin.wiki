@@ -19,6 +19,7 @@ Both developers collaborated closely throughout the entire process, ensuring a h
 
 - **Kotlin** for Android development
 - **FastAPI** backend server (Python)
+- **Google Firebase**
 - **Google Firestore** as the cloud database
 - **Google Cloud Platform (GCP)** for server deployment
 - **Uvicorn** ASGI server for API hosting
